@@ -52,5 +52,5 @@ Notebook no Gemini Notebook (antigo NotebookLM): https://notebook.google.com/not
 - [x] Cada resposta acima aponta para a fonte que a sustenta.
 - [x] Nenhuma fonte tem dado pessoal.
 - [x] O arquivo citado existe e tem conteúdo.
-- [ ] O notebook está compartilhado por link (pendente de confirmação).
+- [x] O notebook está compartilhado por link (acesso: qualquer pessoa com o link).
 - [x] O repositório é público, na conta `ClebersonLeduino`.
